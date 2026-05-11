@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blindauer Sheet Metal &amp; Roofing &middot; Before vs After &middot; AG1 Consulting</title>
+<meta name="description" content="78 years in Green Bay. 4 generations of Blindauers. Zero AI search recommendations for NE Wisconsin roofing queries. Audit + 60-day plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --slate: #1c2532;
+  --slate-deep: #11171f;
+  --slate-elev: #25313f;
+  --copper: #b87333;
+  --copper-bright: #d18a44;
+  --chrome: #d4c9b8;
+  --cream: #f5ede2;
+  --line: rgba(184, 115, 51, 0.22);
+  --safety: #c8403d;
+  --green: #5fa05c;
+  --display: 'Bebas Neue', Inter, sans-serif;
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Inter', system-ui, sans-serif;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--slate-deep); color: var(--cream); font-family: var(--sans); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--copper-bright); text-decoration: none; }
+.container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+
+.hero { padding: 120px 0 80px; text-align: center; position: relative; }
+.hero::before { content: ''; position: absolute; top: 5%; left: 50%; transform: translateX(-50%); width: 900px; height: 600px; background: radial-gradient(ellipse, rgba(184, 115, 51, 0.16), transparent 65%); filter: blur(80px); pointer-events: none; }
+.eyebrow { font-family: var(--display); font-size: 14px; letter-spacing: 0.32em; text-transform: uppercase; color: var(--copper); margin-bottom: 24px; display: block; position: relative; z-index: 2; }
+.hero h1 { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(48px, 7vw, 96px); line-height: 1; letter-spacing: -0.015em; max-width: 1080px; margin: 0 auto 32px; position: relative; z-index: 2; color: var(--cream); }
+.hero h1 em { font-style: italic; color: var(--copper); }
+.hero p { color: rgba(245, 237, 226, 0.78); font-size: 18px; max-width: 720px; margin: 0 auto; line-height: 1.6; position: relative; z-index: 2; }
+
+.section { padding: 80px 0; position: relative; }
+.section.alt { background: var(--slate); }
+.section-title { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(32px, 4vw, 56px); letter-spacing: -0.015em; line-height: 1.05; margin-bottom: 16px; color: var(--cream); }
+.section-title em { font-style: italic; color: var(--copper); }
+.section-sub { color: rgba(245, 237, 226, 0.72); font-size: 17px; margin-bottom: 56px; max-width: 720px; line-height: 1.6; }
+
+.compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.compare-card { border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: var(--slate-elev); transition: all 0.3s; }
+.compare-card:hover { border-color: var(--copper); transform: translateY(-4px); }
+.compare-label { padding: 16px 24px; font-family: var(--display); font-size: 13px; letter-spacing: 0.28em; text-transform: uppercase; }
+.compare-label.current { background: rgba(200, 64, 61, 0.10); color: var(--safety); border-bottom: 1px solid rgba(200, 64, 61, 0.3); }
+.compare-label.new { background: rgba(184, 115, 51, 0.12); color: var(--copper); border-bottom: 1px solid var(--line); }
+.compare-preview { aspect-ratio: 16/10; display: flex; align-items: center; justify-content: center; }
+.compare-preview-content h3 { font-family: var(--serif); font-style: italic; font-size: 32px; font-weight: 500; }
+.compare-preview-content p { font-size: 14px; margin-top: 12px; }
+.compare-preview.current-bg { background: linear-gradient(135deg, var(--slate-deep), var(--slate-elev)); }
+.compare-preview.current-bg h3 { color: var(--cream); }
+.compare-preview.current-bg p { color: var(--chrome); }
+.compare-preview.new-bg { background: linear-gradient(135deg, var(--copper), var(--slate-deep)); }
+.compare-preview.new-bg h3 { color: var(--cream); }
+.compare-preview.new-bg p { color: rgba(245, 237, 226, 0.85); }
+.compare-body { padding: 28px 32px; }
+.compare-body h4 { font-family: var(--serif); font-style: italic; font-size: 24px; font-weight: 500; margin-bottom: 8px; color: var(--cream); }
+.compare-body p { color: rgba(245, 237, 226, 0.72); font-size: 14px; margin-bottom: 20px; }
+.compare-body ul { list-style: none; margin-bottom: 24px; }
+.compare-body li { padding: 6px 0; font-size: 14px; color: rgba(245, 237, 226, 0.78); display: flex; align-items: flex-start; gap: 10px; }
+.compare-body li::before { font-size: 12px; margin-top: 2px; flex-shrink: 0; font-weight: 700; }
+.current li::before { content: '\2717'; color: var(--safety); }
+.new li::before { content: '\2713'; color: var(--green); }
+.compare-cta { display: inline-flex; align-items: center; gap: 8px; padding: 12px 26px; border-radius: 1px; font-family: var(--display); font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; transition: all 0.25s; }
+.cta-current { border: 1px solid rgba(200, 64, 61, 0.4); color: var(--safety); }
+.cta-current:hover { background: rgba(200, 64, 61, 0.08); }
+.cta-new { background: var(--copper); color: var(--slate-deep); }
+.cta-new:hover { background: var(--copper-bright); }
+
+.bombshell-section { background: var(--slate); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.bombshell-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 64px; align-items: center; }
+.bombshell-stat { font-family: var(--serif); font-style: italic; font-size: clamp(80px, 14vw, 200px); font-weight: 500; line-height: 1; color: var(--copper); letter-spacing: -0.02em; }
+.bombshell-stat em { font-style: italic; color: var(--copper-bright); }
+.bombshell-stat-label { font-family: var(--display); font-size: 14px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--chrome); margin-top: 18px; }
+.bombshell-content h2 { font-family: var(--serif); font-style: italic; font-size: clamp(32px, 4vw, 56px); font-weight: 500; line-height: 1.05; margin-bottom: 24px; color: var(--cream); }
+.bombshell-content h2 em { font-style: italic; color: var(--copper); }
+.bombshell-content p { color: rgba(245, 237, 226, 0.85); font-size: 17px; line-height: 1.7; margin-bottom: 16px; }
+.bombshell-content p strong { color: var(--cream); font-weight: 600; }
+
+.disparity-grid { display: grid; grid-template-columns: 1fr; gap: 0; margin-top: 40px; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: var(--slate-elev); }
+.disparity-row { display: grid; grid-template-columns: 1.5fr 1.2fr 1fr 1fr; align-items: center; padding: 22px 32px; border-bottom: 1px solid var(--line); }
+.disparity-row:last-child { border-bottom: none; }
+.disparity-row.header { background: var(--slate-deep); font-family: var(--display); font-size: 12px; letter-spacing: 0.28em; color: var(--chrome); padding: 18px 32px; }
+.disparity-row.you { background: rgba(184, 115, 51, 0.06); }
+.disparity-name { font-family: var(--serif); font-style: italic; font-size: 19px; font-weight: 500; color: var(--cream); }
+.disparity-name.you { color: var(--copper); }
+.disparity-cell { font-size: 14px; color: rgba(245, 237, 226, 0.75); }
+.disparity-cell strong { color: var(--cream); font-weight: 600; }
+
+.plan-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 40px; }
+.plan-card { padding: 32px; background: var(--slate-elev); border: 1px solid var(--line); border-radius: 4px; transition: all 0.3s; }
+.plan-card:hover { border-color: var(--copper); transform: translateY(-4px); }
+.plan-num { font-family: var(--display); font-size: 14px; letter-spacing: 0.22em; color: var(--copper); margin-bottom: 16px; display: block; }
+.plan-card h4 { font-family: var(--serif); font-style: italic; font-size: 24px; font-weight: 500; line-height: 1.15; margin-bottom: 12px; color: var(--cream); }
+.plan-card p { color: rgba(245, 237, 226, 0.68); font-size: 14px; line-height: 1.6; }
+.plan-week { font-family: var(--display); font-size: 12px; letter-spacing: 0.22em; color: var(--copper-bright); margin-top: 16px; display: inline-block; }
+
+.scorecard { border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: var(--slate-elev); }
+.scorecard-header { display: grid; grid-template-columns: 2fr 1fr 1fr; padding: 24px 32px; background: var(--slate-deep); border-bottom: 1px solid var(--line); font-family: var(--display); font-size: 12px; letter-spacing: 0.28em; color: var(--chrome); }
+.scorecard-row { display: grid; grid-template-columns: 2fr 1fr 1fr; padding: 18px 32px; border-bottom: 1px solid var(--line); align-items: center; }
+.scorecard-row:last-child { border-bottom: none; }
+.scorecard-row:hover { background: rgba(184, 115, 51, 0.04); }
+.scorecard-label { font-size: 15px; color: var(--cream); }
+.scorecard-cell { font-size: 14px; }
+.scorecard-cell.current { color: var(--safety); }
+.scorecard-cell.new { color: var(--green); font-weight: 600; }
+
+.cta-section { padding: 120px 0; text-align: center; }
+.cta-section h2 { font-family: var(--serif); font-style: italic; font-size: clamp(36px, 5vw, 64px); font-weight: 500; letter-spacing: -0.015em; margin-bottom: 24px; line-height: 1.05; color: var(--cream); }
+.cta-section h2 em { font-style: italic; color: var(--copper); }
+.cta-section p { color: rgba(245, 237, 226, 0.72); font-size: 17px; margin-bottom: 40px; max-width: 580px; margin-left: auto; margin-right: auto; }
+.cta-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.cta-button { display: inline-flex; align-items: center; gap: 8px; padding: 18px 40px; border-radius: 1px; font-family: var(--display); font-size: 13px; letter-spacing: 0.22em; transition: all 0.25s; }
+.cta-button.primary { background: var(--copper); color: var(--slate-deep); }
+.cta-button.primary:hover { background: var(--copper-bright); transform: translateY(-2px); }
+.cta-button.ghost { border: 1px solid var(--line); color: var(--cream); }
+.cta-button.ghost:hover { border-color: var(--copper); }
+
+footer { padding: 32px 0; border-top: 1px solid var(--line); text-align: center; font-size: 12px; color: var(--chrome); }
+footer a { color: var(--copper); }
+
+@media (max-width: 1024px) { .compare-grid { grid-template-columns: 1fr; } .bombshell-grid { grid-template-columns: 1fr; gap: 32px; } .plan-grid { grid-template-columns: 1fr 1fr; } .disparity-row { grid-template-columns: 1fr 1fr; gap: 12px; padding: 16px 20px; } .disparity-row.header { display: none; } .disparity-cell::before { content: attr(data-label) ': '; color: var(--chrome); font-family: var(--display); font-size: 11px; letter-spacing: 0.22em; margin-right: 6px; } }
+@media (max-width: 720px) { .plan-grid { grid-template-columns: 1fr; } .disparity-row { grid-template-columns: 1fr; gap: 6px; } }
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="container">
+    <span class="eyebrow">Prepared for The Blindauer Family &middot; AG1 Consulting</span>
+    <h1>78 years on the roofs. 4 generations.<br>AI search has <em>never heard</em> of you.</h1>
+    <p>What blindauerroofing.com looks like to a Green Bay homeowner Googling "best roofer Green Bay" tonight versus what 60 days of schema, service pages, and citation work could deliver. The shop, the 1947 founding, the in-house sheet metal, the four generations are all real. The structured data layer is empty.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Blindauer Roofing: <em>before vs after</em></h2>
+    <p class="section-sub">Same 78 years on the same Green Bay block. Same four Blindauer generations. Same in-house sheet metal shop nobody else in the market has. Two very different chances of being recommended when a Brown County homeowner asks ChatGPT for a roofer tonight.</p>
+    <div class="compare-grid">
+      <div class="compare-card">
+        <div class="compare-label current">Today &middot; Live Site</div>
+        <div class="compare-preview current-bg"><div class="compare-preview-content"><h3>blindauerroofing.com</h3><p>Currently live &middot; Click to view</p></div></div>
+        <div class="compare-body current">
+          <h4>What's there now</h4>
+          <p>The shop and the 78-year heritage are exceptional. The website carries almost none of that equity into Google's structured data or AI search citation surfaces.</p>
+          <ul>
+            <li>0 of 5 AI engine recommendations across Green Bay roofing queries</li>
+            <li>Site returns 403 / 404 to crawler user-agents on first probe</li>
+            <li>No LocalBusiness, RoofingContractor, Service, or Review schema</li>
+            <li>No FAQ schema (AI engines have nothing to lift verbatim)</li>
+            <li>No service-area pages for De Pere, Allouez, Bellevue, Ashwaubenon, Howard, Suamico</li>
+            <li>78-year heritage and four generations invisible to Google's structured data layer</li>
+            <li>Security-Luebke (85 yrs, Owens Corning Platinum), Machkovich, Overhead Solutions, Pierce, Weather-Tite dominate the AI Overview</li>
+          </ul>
+          <a href="https://www.blindauerroofing.com/" target="_blank" rel="noopener" class="compare-cta cta-current">View Live Site &rarr;</a>
+        </div>
+      </div>
+      <div class="compare-card">
+        <div class="compare-label new">Proposed &middot; Authority Build</div>
+        <div class="compare-preview new-bg"><div class="compare-preview-content"><h3>The NE Wisconsin authority</h3><p>Click to explore the demo &rarr;</p></div></div>
+        <div class="compare-body new">
+          <h4>What we'd ship</h4>
+          <p>A schema and citation rebuild that converts 78 years of Blindauer continuity and the in-house sheet metal moat into structured authority signals AI engines can read, plus dedicated pages for every Brown County town and every service line.</p>
+          <ul>
+            <li>Crawler-accessible HTML so AI engines see the page on first paint</li>
+            <li>Full RoofingContractor + LocalBusiness + Service + Review + Person + FAQ schema</li>
+            <li>5 service pages (residential, commercial, sheet metal, storm damage, gutters)</li>
+            <li>6 service-area pages (Green Bay, De Pere, Allouez, Bellevue, Ashwaubenon, Howard / Suamico)</li>
+            <li>Four-generation founder story with Person schema and OriginalWorkOf tagging</li>
+            <li>Photo-driven inspection request form with insurance vs out-of-pocket toggle</li>
+            <li>Citation campaign: BBB, Yelp Top 10, Angi, GAF / Owens Corning preferred contractor, Brown County HBA, NRCA</li>
+            <li>Performance gate: top 10 for "roofer Green Bay" by day 60, 2 of 5 AI engine mentions by day 90, or work continues</li>
+          </ul>
+          <a href="../" class="compare-cta cta-new">Open the Demo &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section bombshell-section">
+  <div class="container">
+    <div class="bombshell-grid">
+      <div>
+        <div class="bombshell-stat">0</div>
+        <div class="bombshell-stat-label">of 5 AI queries &middot; 78 years on the roof</div>
+      </div>
+      <div class="bombshell-content">
+        <h2>The shop is real. The <em>search infrastructure</em> isn't.</h2>
+        <p>Blindauer Sheet Metal &amp; Roofing has been operating in Green Bay since 1947. Four generations of Blindauers have run the company. The shop holds an in-house sheet metal fabrication operation almost no other roofer in NE Wisconsin keeps under one roof, and the family still answers the phone on South Broadway. The credibility is real and uncopyable in this market.</p>
+        <p>None of that surfaces in Google's structured data layer. <strong>The website returns 403 / 404 to common crawler user-agents on a basic probe.</strong> AI crawlers reading the page see no document. There is no RoofingContractor schema, no Service schema for the five service lines, no Review schema, no Person schema for the Blindauer family, no FAQ schema. AI engines that decide who to cite for "best roofer Green Bay" cannot see any of it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Side by side with the cited <em>competitors.</em></h2>
+    <p class="section-sub">The heritage and in-house sheet metal are the moat. Blindauer is the only roofer on the Green Bay competitor set with four generations of continuity AND a working sheet metal shop. Most local roofers do shingles OR commercial OR custom metal, never all three. The infrastructure gap is what stops the moat from showing up in AI search.</p>
+    <div class="disparity-grid">
+      <div class="disparity-row header">
+        <div>Shop</div>
+        <div>Moat</div>
+        <div>Schema + Pages</div>
+        <div>AI Recommend</div>
+      </div>
+      <div class="disparity-row you">
+        <div class="disparity-name you">Blindauer Sheet Metal &amp; Roofing</div>
+        <div class="disparity-cell" data-label="Moat"><strong>78yr, 4 gen, in-house metal</strong></div>
+        <div class="disparity-cell" data-label="Schema"><strong>None &middot; crawler-blocked</strong></div>
+        <div class="disparity-cell" data-label="AI"><strong>0 of 5</strong></div>
+      </div>
+      <div class="disparity-row">
+        <div class="disparity-name">Security-Luebke Roofing</div>
+        <div class="disparity-cell" data-label="Moat">85 yrs, Owens Corning Platinum</div>
+        <div class="disparity-cell" data-label="Schema">Full &middot; multi-page</div>
+        <div class="disparity-cell" data-label="AI">5 of 5</div>
+      </div>
+      <div class="disparity-row">
+        <div class="disparity-name">Machkovich Roofing</div>
+        <div class="disparity-cell" data-label="Moat">Since 1999, IKO 50-yr warranty</div>
+        <div class="disparity-cell" data-label="Schema">Present &middot; partial</div>
+        <div class="disparity-cell" data-label="AI">3 of 5</div>
+      </div>
+      <div class="disparity-row">
+        <div class="disparity-name">Overhead Solutions</div>
+        <div class="disparity-cell" data-label="Moat">10K+ projects, 800+ reviews</div>
+        <div class="disparity-cell" data-label="Schema">Full &middot; service-area pages</div>
+        <div class="disparity-cell" data-label="AI">4 of 5</div>
+      </div>
+      <div class="disparity-row">
+        <div class="disparity-name">Weather-Tite Exteriors</div>
+        <div class="disparity-cell" data-label="Moat">Since 1990, GAF Elite Master</div>
+        <div class="disparity-cell" data-label="Schema">Present &middot; partial</div>
+        <div class="disparity-cell" data-label="AI">3 of 5</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <h2 class="section-title">The <em>60-day</em> plan.</h2>
+    <p class="section-sub">Four phases. By day 60, Blindauer is a named recommendation in 2 of 5 AI search queries, ranked top 10 for "roofer Green Bay," with service-area pages live for every Brown County town and the 1947 four-generation story surfaced as structured authority.</p>
+    <div class="plan-grid">
+      <div class="plan-card"><span class="plan-num">PHASE 01</span><h4>Foundation</h4><p>Open the site to crawlers. RoofingContractor + LocalBusiness + Service + Review + Person + FAQ schema. Founding-date and generation-count tagged in JSON-LD. Google Business Profile + Search Console wiring.</p><span class="plan-week">Weeks 1&ndash;2</span></div>
+      <div class="plan-card"><span class="plan-num">PHASE 02</span><h4>Service + Area Pages</h4><p>5 service pages (residential, commercial, sheet metal, storm damage, gutters) + 6 service-area pages (Green Bay, De Pere, Allouez, Bellevue, Ashwaubenon, Howard / Suamico). Inspection request form built.</p><span class="plan-week">Weeks 2&ndash;6</span></div>
+      <div class="plan-card"><span class="plan-num">PHASE 03</span><h4>Citation Campaign</h4><p>BBB, Yelp Top 10, Angi, GAF / Owens Corning preferred contractor application, Brown County HBA, NRCA membership, Door County Visitor Bureau, Wisconsin Builder Magazine. Heritage-business press pitch.</p><span class="plan-week">Weeks 3&ndash;10</span></div>
+      <div class="plan-card"><span class="plan-num">PHASE 04</span><h4>Reputation Flywheel</h4><p>Post-job SMS review-request automation. Monthly content cadence (recent residential, commercial, sheet metal reveals). Storm-season insurance lead segmentation. Monthly performance dashboard.</p><span class="plan-week">Weeks 6&ndash;12</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">The <em>scorecard.</em></h2>
+    <p class="section-sub">Every signal AI search engines check, the current blindauerroofing.com graded against the 60-day rebuild.</p>
+    <div class="scorecard">
+      <div class="scorecard-header"><div>Signal</div><div>Today</div><div>After plan</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Crawler-accessible HTML</div><div class="scorecard-cell current">&times; 403 / 404 on probe</div><div class="scorecard-cell new">&check; Open + sitemap</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">RoofingContractor + LocalBusiness schema</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">&check; Full</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Service schema (5 service lines)</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">&check; 5 services</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Review schema (existing reviews)</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">&check; Live</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">FAQPage schema</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">&check; 12+ Q&amp;As</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Service-area pages (6 Brown County towns)</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">6 dedicated</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">"Founded 1947 / 4-generation" Person schema</div><div class="scorecard-cell current">&times; Plain text only</div><div class="scorecard-cell new">&check; Structured</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Photo-driven inspection request form</div><div class="scorecard-cell current">&times; Phone-only</div><div class="scorecard-cell new">&check; Live</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">BBB + Yelp Top 10 (Green Bay roofers)</div><div class="scorecard-cell current">Verification needed</div><div class="scorecard-cell new">Top 5 target</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">GAF / Owens Corning preferred contractor</div><div class="scorecard-cell current">Verification needed</div><div class="scorecard-cell new">Application filed</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">AI engine recommendation rate</div><div class="scorecard-cell current">0 of 5</div><div class="scorecard-cell new">2 of 5 target</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Authority tier</div><div class="scorecard-cell current">Word-of-mouth only</div><div class="scorecard-cell new">Word-of-mouth + Search</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="container">
+    <h2>The Green Bay homeowner Googling roofers<br><em>tonight</em> can't find you.</h2>
+    <p>Right now, ChatGPT is sending them to Security-Luebke and Overhead Solutions. Sixty days from now, that changes.</p>
+    <div class="cta-buttons">
+      <a href="mailto:info@andreicopy.net" class="cta-button primary">Book the Strategy Call &rarr;</a>
+      <a href="../" class="cta-button ghost">Open the Demo &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>AG1 Consulting &middot; Andrei Givero &middot; info@andreicopy.net &middot; <a href="https://andrei170.github.io/ag1/">andrei170.github.io/ag1</a></span>
+</footer>
+</body>
+</html>
